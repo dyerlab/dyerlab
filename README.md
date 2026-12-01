@@ -20,11 +20,11 @@ This is the default repository for all publically available code developed by [R
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs](https://www.rodneydyer.com/genetic-gravity/)
 - [Does Cultivar Gene Escape Impact Local Dogwood Populations?](https://www.rodneydyer.com/does-cultivar-gene-escape-impact-local-dogwood-populations/)
 - [Urbanization and the Reshaping of Plant–Insect Interactions: Reproduction, Pollination, Herbivory, and Parasitism in American Holly &lpar;Ilex opaca&rpar;](https://www.rodneydyer.com/licensed_to_ilex/)
 - [Infrastructure following pedagogy: Focusing LLMs on a Structured &amp; Embedded Curriculum](https://www.rodneydyer.com/infrastructure-following-pedagogy-focusing-llms-on-a-structured-embedded-curriculum/)
 - [Your Vault, Your Vectors — Building a Local-First MCP Server for Your PKM](https://www.rodneydyer.com/your-vault-your-vectors-building-a-local-first-mcp-server-for-obsidian/)
-- [Escaping Walled Chat Gardens—A Chat History Converter](https://www.rodneydyer.com/escaping-walled-chat-gardens-a-chat-history-converter/)
 <!-- BLOG-POST-LIST:END -->
 
 <br />
